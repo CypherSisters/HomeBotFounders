@@ -298,6 +298,13 @@ the router, and protection is off in the seeded configuration
 
 More about PuffPAI: [puffpai.com](https://www.puffpai.com).
 
+## Authorship
+
+Built by Bethany Ponce ([github.com/runbethany-run](https://github.com/runbethany-run)) and Rachel Tyler.
+
+- **Bethany:** core agents, build pipeline, security pass, tests.
+- **Rachel:** design, testing, theorizing, iteration.
+
 ## License
 
 Apache-2.0. See [`LICENSE`](LICENSE), [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md),
